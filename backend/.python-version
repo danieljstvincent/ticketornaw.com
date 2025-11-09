@@ -1,0 +1,4 @@
+# This file helps IDEs detect the Python version
+# The actual Python version is managed by Docker
+# For local development, create a virtual environment
+
